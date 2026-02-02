@@ -1,7 +1,6 @@
-import './App.css';
 import { TaskTracker } from './components';
 
-function App() {
+export function App() {
   return <TaskTracker />;
 }
 
