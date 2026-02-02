@@ -1,0 +1,67 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <g id="braceLeft">
+            <!-- 50 x 160 -->
+            <path d="M 25 80 L -25 0 L 25 -80"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  fill="none"/>
+        </g>
+
+        <g id="braceRight">
+            <!-- 50 x 160 -->
+            <path d="M -25 80 L 25 0 L -25 -80"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  fill="none"/>
+        </g>
+
+        <g id="name">
+            <text font-family="Inter, sans-serif"
+                  font-weight="700"
+                  text-anchor="middle"
+                  dominant-baseline="middle">
+                WebAppCraft
+            </text>
+        </g>
+
+
+        <filter id="blur">
+            <feGaussianBlur stdDeviation="8" />
+        </filter>
+
+        <mask id="backgroundMask">
+            <rect x="-250" y="-250" width="500" height="500" fill="#505050"/>
+            <rect x="-140" y="-40" width="280" height="80" fill="#252525" filter="url(#blur)"/>
+            <rect x="-120" y="-20" width="220" height="40" fill="#000000" filter="url(#blur)"/>
+        </mask>
+
+        <g id="backgroundMatrix">
+            <text font-family="monospace" font-size="14" text-anchor="middle" dominant-baseline="central" mask="url(#backgroundMask)">
+                <tspan x="0" y="-75" >01010111011001010110010</tspan>
+                <tspan x="0" y="-60" >01001000001011100000111011</tspan>
+                <tspan x="0" y="-45" >0000010000110111001001100100</tspan>
+                <tspan x="0" y="-30" >0010110011001110100000010100101</tspan>
+                <tspan x="0" y="-15" >000010100101011101100101011001001</tspan>
+                <tspan x="0" y="0" >0100100000101110000011100000100011</tspan>
+                <tspan x="0" y="15" >001101110010011000010110011001011</tspan>
+                <tspan x="0" y="30" >1110100000010100000101001010001</tspan>
+                <tspan x="0" y="45" >01110110010101100010010001111</tspan>
+                <tspan x="0" y="60" >001011100000111000001000110</tspan>
+                <tspan x="0" y="75" >001101110010011000010001</tspan>
+            </text>
+        </g>
+    </defs>
+
+    <g transform="translate(250, 250)">
+        <use href="#backgroundMatrix" x="0" y="0" fill="#82B446"/>
+
+        <use href="#name" fill="#4682B4" font-size="34"/>
+
+        <use href="#braceLeft" x="-125" y="0" stroke="#4682B4"/>
+        <use href="#braceRight" x="125" y="0" stroke="#4682B4"/>
+    </g>
+
+</svg>
