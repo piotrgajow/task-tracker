@@ -6,7 +6,7 @@ export const TaskTracker = () => {
   const [storageKey, setStorageKey] = useState<string>();
 
   if (!storageKey) {
-    return <StorageKeySelection onSelected={setStorageKey} />;
+    return <StorageKeySelection onSelectionConfirmed={setStorageKey} />;
   }
 
   return <TaskList storageKey={storageKey} onBack={() => setStorageKey(undefined)} />;
