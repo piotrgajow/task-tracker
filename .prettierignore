@@ -1,0 +1,6 @@
+dist
+node_modules
+coverage
+public
+.prettierignore
+package-lock.json
