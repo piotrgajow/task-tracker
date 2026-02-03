@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { StorageKeySelection } from './StorageKeySelection';
-import { TaskList } from './TaskList';
+import { TaskView } from './TaskView';
 
 export const TaskTracker = () => {
   const [storageKey, setStorageKey] = useState<string>();
@@ -9,5 +9,5 @@ export const TaskTracker = () => {
     return <StorageKeySelection onSelectionConfirmed={setStorageKey} />;
   }
 
-  return <TaskList storageKey={storageKey} onBack={() => setStorageKey(undefined)} />;
+  return <TaskView storageKey={storageKey} onBack={() => setStorageKey(undefined)} />;
 };

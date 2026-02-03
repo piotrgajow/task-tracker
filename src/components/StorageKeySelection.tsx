@@ -46,7 +46,7 @@ export const StorageKeySelection = (props: StorageKeySelectionProps) => {
   }, [selectedKey, onSelectionConfirmed]);
 
   return (
-    <div className="min-h-screen bg-background flex items-center justify-center p-4">
+    <div className="w-screen h-screen flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         <div className="bg-card border border-border rounded-xl p-6 shadow-lg">
           <div className="flex items-center gap-3 mb-6">
