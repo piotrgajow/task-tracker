@@ -1,0 +1,15 @@
+services:
+  tracker-ui:
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    environment:
+      - VIRTUAL_HOST=task-tracker.webappcraft.com
+      - LETSENCRYPT_HOST=task-tracker.webappcraft.com
+    restart: unless-stopped
+    networks:
+      - nginx-network
+
+networks:
+  nginx-network:
+    external: true
